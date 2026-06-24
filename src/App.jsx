@@ -1,15 +1,15 @@
-import Hero from "./components/Hero";
 import Navbar from "./components/Navbar";
+import Hero from "./components/Hero";
 import Footer from "./components/Footer";
 
-function App()
-{
-  return(
+function App() {
+  return (
     <>
-    <Navbar />  
-    <Hero />
-    <Footer />
+      <Navbar />
+      <Hero />
+      <Footer />
     </>
   );
 }
+
 export default App;
